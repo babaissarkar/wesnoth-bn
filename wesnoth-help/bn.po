@@ -3303,7 +3303,7 @@ msgid ""
 "normal, and is part of learning the game. When that happens, try to learn "
 "from your mistakes: watch the replay, try to understand what you did wrong, "
 "then <ref dst='saveload'>restart the scenario</ref> and try again."
-msgstr ""
+msgstr "খেলা শুরু করার সময়, আপনি সম্ভবত কিছু ঘটনাক্রম হারবেন। এটি স্বাভাবিক, এবং এটি খেলা শেখারই অংশ। যখন এমন হয়, তখন আপনার ভুল থেকে শেখার চেষ্টা করুন: রিপ্লে দেখুন, কী ভুল করেছেন তা বোঝার চেষ্টা করুন, তারপর <ref dst='saveload'>ঘটনাক্রমটি আবার শুরু করুন</ref> এবং আবার চেষ্টা করুন।"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:319
@@ -3325,7 +3325,7 @@ msgid ""
 "• Playing a poor strategy: for example, recruiting the wrong types of units, "
 "fighting at the wrong <ref dst='time_of_day'>time of day</ref>, not taking "
 "advantage of terrain features or units’ special abilities, and so on."
-msgstr ""
+msgstr "• দুর্বল কৌশল ব্যবহার করা: উদাহরণস্বরূপ, ভুল ধরনের ইউনিট নিয়োগ করা, ভুল <ref dst='time_of_day'>দিনের সময়ে</ref> লড়াই করা, ভূমির বৈশিষ্ট্য বা ইউনিটের বিশেষ ক্ষমতার সুবিধা না নেওয়া, ইত্যাদি।"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:325
@@ -3334,7 +3334,7 @@ msgid ""
 "dialog about what to expect from a difficult scenario and how to prepare for "
 "it. If you have a loyal mage on your side, take the time to listen to its "
 "advice; it may save your life."
-msgstr ""
+msgstr "• ইঙ্গিত লক্ষ্য না করা। অনেক সময় ঘটনাক্রমের গল্প ও সংলাপে একটি কঠিন ঘটনাক্রম থেকে কী আশা করা যায় এবং তার জন্য কীভাবে প্রস্তুত হতে হবে, সে সম্পর্কে সূত্র থাকে। আপনার দলে যদি একটি বিশ্বস্ত জাদুবিদ থাকে, তার উপদেশ মন দিয়ে শোনার সময় নিন; তা আপনার জীবন বাঁচাতে পারে।"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:327
@@ -3348,7 +3348,7 @@ msgid ""
 "you may try to go back a scenario or two and win them more convincingly, or "
 "change to an easier difficulty. (However, remember that <i>some</i> losses "
 "are expected, particularly at higher difficulties.)"
-msgstr ""
+msgstr "• আগের ঘটনাক্রমে কোনো মতে জয় পাওয়া। ঘটনাক্রমগুলো সাধারণত ধরে নেয় যে আপনার কাছে কিছু <i>অতিরিক্ত স্বর্ণ</i> এবং আপনার <i>পুনরায় ডাকার তালিকায়</i>-এ কিছু অভিজ্ঞ ইউনিট থাকবে। (এই ধারণাগুলো টিউটোরিয়ালে ব্যাখ্যা করা হয়েছে।) যদি আপনি কোনো ঘটনাক্রম জিতেও যান, কিন্তু আপনার বেশিরভাগ অভিজ্ঞ ইউনিট এবং অনেকটা স্বর্ণ হারান, তাহলে পরের ঘটনাক্রমটি হারানো অভিজ্ঞ খেলোয়াড়ের পক্ষেও খুব কঠিন হতে পারে। এমন পরিস্থিতিতে পড়লে, আপনি এক-দুটি ঘটনাক্রমে ফিরে গিয়ে সেগুলো আরও ভালোভাবে জেতার চেষ্টা করতে পারেন, বা সহজতর কঠিনতার স্তরে যেতে পারেন। (তবে মনে রাখবেন, বিশেষ করে বেশি কঠিনতায়, <i>কিছু</i> ক্ষতি প্রত্যাশিত।)"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:329
@@ -3359,7 +3359,7 @@ msgid ""
 "level units, you might win a scenario easily but have not enough gold "
 "carryover for the next scenario. (This would be an example of “barely "
 "scraping a victory”.)"
-msgstr ""
+msgstr "• দুর্বল স্বর্ণ ব্যবস্থাপনা। উচ্চতর কঠিনতার স্তরে স্বর্ণ ব্যবস্থাপনা — আয় বাড়াতে গ্রাম দখল করা, এবং ব্যয় কমাতে নিম্ন-পর্যায়ের ইউনিট ও নতুন নিয়োগকৃত ইউনিট ব্যবহার করা — গুরুত্বপূর্ণ হয়ে ওঠে। আপনি যদি অনেক উচ্চ-পর্যায়ের ইউনিট ব্যবহার করেন, তাহলে কোনো ঘটনাক্রম সহজে জিততে পারেন, কিন্তু পরের ঘটনাক্রমের জন্য যথেষ্ট অতিরিক্ত স্বর্ণ নাও থাকতে পারে। (এটি “কোনো মতে জয় পাওয়া”-র একটি উদাহরণ।)"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:331
@@ -3381,7 +3381,7 @@ msgid ""
 "• You may have played a strategy that the campaign developer did not "
 "anticipate, and ended up with a set of high-level units not suitable for the "
 "next scenario."
-msgstr ""
+msgstr "• আপনি এমন একটি কৌশল খেলেছেন, যা ঘটনাক্রম ডেভেলপার অনুমান করেননি, এবং ফলস্বরূপ আপনার কাছে এমন একদল উচ্চ-পর্যায়ের ইউনিট এসেছে, যা পরের ঘটনাক্রমের জন্য উপযুক্ত নয়।"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:337
@@ -3392,7 +3392,7 @@ msgid ""
 "they happen. (It is under discussion whether foreknowledge is expected at "
 "the highest difficulties. Requiring above-average luck, however, would "
 "qualify as a bug.)"
-msgstr ""
+msgstr "• আপনি এমন একটি গটনাক্রম খেলছেন, যা কেবল দ্বিতীয় বা তৃতীয়বার খেলার পরেই জেতা যায়; কারণ হয়তো এতে গড়পড়তার চেয়ে বেশি ভাগ্যের প্রয়োজন, অথবা খেলোয়াড়দের পূর্বজ্ঞান ধরে নেওয়া হয়েছে — অর্থাৎ, কী চমক আসছে তা তা ঘটার আগে জানার কথা বলা হয়েছে। (সর্বোচ্চ কঠিনতার স্তরে পূর্বজ্ঞান প্রত্যাশিত কি না, তা নিয়ে আলোচনা চলছে। তবে গড়পড়তার চেয়ে বেশি ভাগ্য চাওয়া হলে, তা অবশ্যই একটি ত্রুতি হিসেবে গণ্য হবে।)"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:339
@@ -3407,7 +3407,7 @@ msgid ""
 "luck does not excuse a loss; having below-average luck is perfectly normal, "
 "and scenarios are designed to be winnable even with below-average luck. It "
 "is only exceedingly bad luck, over multiple turns, that we mean here."
-msgstr ""
+msgstr "• অস্বাভাবিকভাবে খারাপ ভাগ্য। কোনো আক্রমণ লাগবে কি না তা এলোমেলো, তাই এমন হতে পারে যে শত্রুর অনেক আঘাত লেগেছে এবং আপনার অনেক আঘাত মিস হয়েছে। তবে এটি খুবই বিরল ঘটনা—খুব ছোট ও সংক্ষিপ্ত ঘটনাক্রম ছাড়া প্রায় শোনা যায় না। আসলে, ভালো পরিকল্পনা নিয়ে কিন্তু গড়ের চেয়ে কম ভাগ্য পেয়ে হারার চেয়ে, খারাপ পরিকল্পনা নিয়ে গড়ের চেয়ে বেশি ভাগ্য পেয়েও হারাই বেশি সাধারণ। তাছাড়া, শুধু “গড়ের চেয়ে কম” ভাগ্য হারার অজুহাত নয়; গড়ের চেয়ে কম ভাগ্য পুরোপুরি স্বাভাবিক, এবং ঘটনাক্রমগুলো এমনভাবেই তৈরি যে এই ভাগ্য নিয়েও জেতা সম্ভব। এখানে আমরা বলতে চাই বহু দান জুড়ে অত্যন্ত খারাপ ভাগ্যকে।"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:341
@@ -3417,7 +3417,7 @@ msgid ""
 "the <i>common</i> errors, listed above, and is not indicative of a bug in "
 "the campaign. However, if you still think you found a bug, then by all "
 "means, report it!"
-msgstr ""
+msgstr "• এই কারণগুলোর যেকোনো একটির জন্য হারকে দায়ী করতে সাবধান থাকুন। আপনি যদি অভিজ্ঞ খেলোয়াড় না হন, তাহলে অনেক বেশি সম্ভাবনা যে আপনার হারটি উপরে তালিকাভুক্ত <i>সাধারণ</i> ভুলগুলোর কোনো একটির কারণে হয়েছে, এবং এটি ঘটনাক্রমে কোনো ত্রুটির ইঙ্গিত নয়। তবে, তবুও যদি আপনি মনে করেন যে একটি ত্রুটি পেয়েছেন, তাহলে অবশ্যই তা রিপোর্ট করুন!"
 
 #. [topic]: id=whylost
 #: data/core/help.cfg:343
@@ -3427,7 +3427,7 @@ msgid ""
 "the statistics is no substitute to watching the replay and looking for "
 "strategic mistakes, or small bits of luck at critical points in the "
 "engagement."
-msgstr ""
+msgstr "“ক্ষতির গণনা” ডায়লগটি এমন কিছু পরিসংখ্যান দেখায়, যা কোনো লড়াই খুব সৌভাগ্যজনক বা খুব দুর্ভাগ্যজনক ছিল কি না বুঝতে সাহায্য করে। তবে, এই পরিসংখ্যান পড়ার অর্থ এই নয় যে রিপ্লে দেখা এবং কৌশলগত ভুল, কিংবা সংঘর্ষের গুরুত্বপূর্ণ মুহূর্তে ভাগ্যের ছোটখাটো প্রভাব খুঁজে দেখা অপ্রয়োজনীয়।"
 
 #. [topic]: id=combat
 #: data/core/help.cfg:350
@@ -3447,7 +3447,7 @@ msgid ""
 "<i>melee</i>, which usually involves weapons such as swords, axes or fangs; "
 "and <i>ranged</i>, which usually involves weapons such as bows, spears and "
 "fireballs."
-msgstr ""
+msgstr "<i>ব্যাটল ফর ওয়েসনথে</i> যুদ্ধ সবসময় পাশের ষড়ভূজে থাকা ইউনিটগুলোর মধ্যে ঘটে। আপনার ইউনিটে ক্লিক করুন, তারপর যে শত্রুকে আক্রমণ করতে চান তার ওপর ক্লিক করুন: আপনার ইউনিটটি শত্রু ইউনিটের দিকে এগিয়ে যাবে, এবং তারা পাশাপাশি এলে যুদ্ধ শুরু হবে। আক্রমণকারী ও প্রতিরক্ষাকারী পর্যায়ক্রমে আঘাত করবে, যতক্ষণ না উভয়েই তাদের বরাদ্দ করা আঘাতের সংখ্যা ব্যবহার করে ফেলে। আক্রমণকারী তার আক্রমণের জন্য একটি অস্ত্র বেছে নেয়, এবং প্রতিরক্ষাকারী একই ধরনের তার একটি আক্রমণ দিয়ে পাল্টা আঘাত করে। আক্রমণের দুইটি ধরন আছে: <i>নিকট</i>, যা সাধারণত তলোয়ার, কুড়াল বা দন্তযুক্ত অস্ত্র জড়িত; এবং <i>দূর</i>, যা সাধারণত ধনুক, বর্শা এবং অগ্নিগোলকের মতো অস্ত্র জড়িত।"
 
 #. [topic]: id=combat
 #: data/core/help.cfg:353
